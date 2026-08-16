@@ -1,0 +1,101 @@
+name,club,nationality,age,primary_position,ova,pot,value_eur,wage_eur
+K. Mbappé,Paris Saint-Germain,France,21,ST,90,95,185500000.0,160000.0
+Neymar Jr,Paris Saint-Germain,Brazil,28,LW,91,91,132000000.0,270000.0
+K. De Bruyne,Manchester City,Belgium,29,CAM,91,91,129000000.0,370000.0
+J. Sancho,Borussia Dortmund,England,20,RM,87,93,124000000.0,82000.0
+K. Havertz,Chelsea,Germany,21,CAM,85,93,121000000.0,105000.0
+M. Salah,Liverpool,Egypt,28,RW,90,90,120500000.0,250000.0
+S. Mané,Liverpool,Senegal,28,LW,90,90,120500000.0,250000.0
+J. Oblak,Atlético Madrid,Slovenia,27,GK,91,93,120000000.0,125000.0
+R. Sterling,Manchester City,England,25,LW,88,90,114500000.0,270000.0
+T. Alexander-Arnold,Liverpool,England,21,RB,87,92,114000000.0,110000.0
+V. van Dijk,Liverpool,Netherlands,28,CB,90,91,113000000.0,210000.0
+R. Lewandowski,FC Bayern München,Poland,31,ST,91,91,111000000.0,240000.0
+M. ter Stegen,FC Barcelona,Germany,28,GK,90,93,110000000.0,260000.0
+P. Dybala,Juventus,Argentina,26,CF,88,89,109000000.0,190000.0
+H. Kane,Tottenham Hotspur,England,26,ST,88,89,109000000.0,220000.0
+Bruno Fernandes,Manchester United,Portugal,25,CAM,87,90,105500000.0,195000.0
+L. Messi,FC Barcelona,Argentina,33,RW,93,93,103500000.0,560000.0
+J. Kimmich,FC Bayern München,Germany,25,CDM,88,90,103000000.0,145000.0
+Alisson,Liverpool,Brazil,27,GK,90,91,102000000.0,160000.0
+M. de Ligt,Juventus,Netherlands,20,CB,85,92,99000000.0,81000.0
+Bernardo Silva,Manchester City,Portugal,25,RW,87,88,95000000.0,230000.0
+G. Donnarumma,Milan,Italy,21,GK,85,92,93500000.0,34000.0
+A. Laporte,Manchester City,France,26,CB,87,90,92500000.0,200000.0
+E. Haaland,Borussia Dortmund,Norway,19,ST,84,92,92000000.0,56000.0
+Ederson,Manchester City,Brazil,26,GK,88,91,92000000.0,195000.0
+A. Robertson,Liverpool,Scotland,26,LB,87,89,90500000.0,155000.0
+Casemiro,Real Madrid,Brazil,28,CDM,89,89,90500000.0,310000.0
+E. Hazard,Real Madrid,Belgium,29,LW,88,88,89500000.0,350000.0
+Fabinho,Liverpool,Brazil,26,CDM,87,89,88500000.0,155000.0
+T. Kroos,Real Madrid,Germany,30,CM,88,88,87500000.0,310000.0
+M. Rashford,Manchester United,England,22,LM,85,91,86500000.0,150000.0
+L. Martínez,Inter,Argentina,22,ST,84,91,86500000.0,130000.0
+H. Son,Tottenham Hotspur,Korea Republic,27,LM,87,87,85000000.0,165000.0
+K. Benzema,Real Madrid,France,32,CF,89,89,83500000.0,350000.0
+S. Agüero,Manchester City,Argentina,32,ST,89,89,83500000.0,300000.0
+T. Courtois,Real Madrid,Belgium,28,GK,89,90,82000000.0,250000.0
+L. Sané,FC Bayern München,Germany,24,LM,85,90,81500000.0,100000.0
+Roberto Firmino,Liverpool,Brazil,28,CF,87,87,81500000.0,190000.0
+F. de Jong,FC Barcelona,Netherlands,23,CM,85,90,81000000.0,190000.0
+A. Griezmann,FC Barcelona,France,29,ST,87,87,79500000.0,290000.0
+N. Kanté,Chelsea,France,29,CDM,88,88,78000000.0,190000.0
+C. Immobile,Lazio,Italy,30,ST,87,87,78000000.0,125000.0
+M. Verratti,Paris Saint-Germain,Italy,27,CM,86,87,77500000.0,135000.0
+P. Pogba,Manchester United,France,27,CM,86,87,77500000.0,190000.0
+K. Koulibaly,Napoli,Senegal,29,CB,88,88,76500000.0,140000.0
+S. Milinković-Savić,Lazio,Serbia,25,CM,85,89,74500000.0,95000.0
+T. Werner,Chelsea,Germany,24,ST,85,88,74500000.0,135000.0
+F. Valverde,Real Madrid,Uruguay,21,CM,83,90,73500000.0,135000.0
+R. Varane,Real Madrid,France,27,CB,86,88,72500000.0,220000.0
+M. Depay,Olympique Lyonnais,Netherlands,26,CF,85,88,71500000.0,115000.0
+S. Gnabry,FC Bayern München,Germany,24,RM,85,87,70000000.0,100000.0
+P. Aubameyang,Arsenal,Gabon,31,ST,87,87,67500000.0,170000.0
+M. Škriniar,Inter,Slovakia,25,CB,85,89,67000000.0,130000.0
+C. Lenglet,FC Barcelona,France,25,CB,85,89,67000000.0,190000.0
+Rodri,Manchester City,Spain,24,CDM,85,88,66500000.0,145000.0
+Oyarzabal,Real Sociedad,Spain,23,LW,84,90,66500000.0,47000.0
+Marquinhos,Paris Saint-Germain,Brazil,26,CB,85,89,66000000.0,115000.0
+T. Müller,FC Bayern München,Germany,30,CAM,86,86,65500000.0,130000.0
+Arthur,Juventus,Brazil,23,CM,84,89,63500000.0,100000.0
+M. Icardi,Paris Saint-Germain,Argentina,27,ST,85,86,63000000.0,135000.0
+R. Lukaku,Inter,Belgium,27,ST,85,86,63000000.0,165000.0
+A. Di María,Paris Saint-Germain,Argentina,32,RW,87,87,63000000.0,160000.0
+Cristiano Ronaldo,Juventus,Portugal,35,ST,92,92,63000000.0,220000.0
+João Félix,Atlético Madrid,Portugal,20,CF,81,93,62500000.0,52000.0
+H. Ziyech,Chelsea,Morocco,27,CAM,85,86,62000000.0,140000.0
+Carvajal,Real Madrid,Spain,28,RB,86,86,61500000.0,230000.0
+A. Martial,Manchester United,France,24,ST,84,88,61000000.0,155000.0
+K. Coman,FC Bayern München,France,24,LM,84,88,60500000.0,95000.0
+J. Brandt,Borussia Dortmund,Germany,24,CAM,84,88,60500000.0,75000.0
+M. Ødegaard,Real Madrid,Norway,21,CAM,83,89,58500000.0,135000.0
+L. Goretzka,FC Bayern München,Germany,25,CM,84,88,58500000.0,105000.0
+Reguilón,Tottenham Hotspur,Spain,23,LB,82,89,58000000.0,85000.0
+Cucurella,Getafe CF,Spain,21,LM,81,89,58000000.0,28000.0
+Ricardo Pereira,Leicester City,Portugal,26,RB,85,86,58000000.0,120000.0
+H. Aouar,Olympique Lyonnais,France,22,CM,81,89,57500000.0,65000.0
+O. Dembélé,FC Barcelona,France,23,LW,83,89,57500000.0,175000.0
+N. Süle,FC Bayern München,Germany,24,CB,84,89,57500000.0,84000.0
+Luis Alberto,Lazio,Spain,27,CAM,85,85,57500000.0,100000.0
+J. Henderson,Liverpool,England,30,CDM,86,86,57000000.0,140000.0
+Ferran Torres,Manchester City,Spain,20,RM,81,89,56500000.0,95000.0
+A. Hakimi,Inter,Morocco,21,RM,83,88,56000000.0,90000.0
+S. Bergwijn,Tottenham Hotspur,Netherlands,22,LM,83,88,56000000.0,105000.0
+Grimaldo,SL Benfica,Spain,24,LB,84,88,56000000.0,20000.0
+Sergio Busquets,FC Barcelona,Spain,31,CDM,87,87,56000000.0,240000.0
+Saúl,Atlético Madrid,Spain,25,CM,84,87,55500000.0,78000.0
+W. Ndidi,Leicester City,Nigeria,23,CDM,84,88,55000000.0,95000.0
+C. Eriksen,Inter,Denmark,28,CAM,85,85,54500000.0,155000.0
+Koke,Atlético Madrid,Spain,28,CM,85,85,54000000.0,90000.0
+A. Gómez,Atalanta,Argentina,32,CAM,86,86,54000000.0,100000.0
+A. Davies,FC Bayern München,Canada,19,LB,81,89,53000000.0,40000.0
+R. Mahrez,Manchester City,Algeria,29,RW,85,85,53000000.0,210000.0
+L. Insigne,Napoli,Italy,29,LW,85,85,53000000.0,120000.0
+W. Szczęsny,Juventus,Poland,30,GK,87,87,53000000.0,105000.0
+Gabriel Jesus,Manchester City,Brazil,23,ST,83,87,52500000.0,150000.0
+J. Giménez,Atlético Madrid,Uruguay,25,CB,84,88,52500000.0,71000.0
+Thiago,Liverpool,Spain,29,CM,85,85,52500000.0,150000.0
+G. Wijnaldum,Liverpool,Netherlands,29,CM,85,85,52500000.0,150000.0
+Richarlison,Everton,Brazil,23,ST,81,88,52000000.0,90000.0
+A. Wan-Bissaka,Manchester United,England,22,RB,83,88,52000000.0,115000.0
+D. van de Beek,Manchester United,Netherlands,23,CM,83,87,52000000.0,125000.0
